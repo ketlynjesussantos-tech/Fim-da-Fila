@@ -1,0 +1,344 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#92078b,#5b5fc7,#26ceb7);
+}
+
+
+h1, h2, h3, h4, button, p, li, h5, h6{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.body-index{
+
+}
+
+.container-informacoes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    background-color: rgb(32, 32, 32);
+    padding: 10px;
+    max-width: fit-content;
+    position: relative;
+    left: 50vw;
+    transform: translateX(-50%);
+    border-radius: 25px;
+    margin-top: 30px;
+    color: #e0e0e0;
+    font-weight: 200;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.349);
+    
+}
+
+.lista-de-sabores{
+
+    background-color: rgb(32, 32, 32);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    
+    max-width: 300px;
+    height: fit-content;
+    position: relative;
+    left: 50vw;
+    transform: translateX(-50%);
+    border-radius: 25px;
+    color: #e0e0e0;
+
+    font-weight: 200;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.349);
+
+}
+
+.container-lanche{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(32, 32, 32);
+    padding: 10px;
+    max-width: fit-content;
+    position: relative;
+    left: 50vw;
+    transform: translateX(-50%);
+    border-radius: 25px;
+    margin-top: 30px;
+    min-width: 365px;
+    max-width: 366px;
+    color: #e0e0e0;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.349);
+}
+.h2-nome-lanche{
+    font-weight: 400;
+    color: #c83dffc7;
+    
+}
+.container-preco{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-weight: 300;
+}
+.h3-valor{
+    font-weight: 400;
+}
+
+.btn-sair{
+    background-color: #9308d4d8;
+    color: #ededed;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: 2px solid #bc2cff;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    transition: 0.5s;
+}
+
+.btn-comprar{
+    border-radius: 20px;
+    border: 2px solid ;
+    border-color: #9408d4;
+
+    background: linear-gradient(160deg,rgb(119, 7, 194), rgba(218, 2, 189, 0.801));
+    color: #ededed;
+
+    
+    font-weight: 500;
+    justify-content: center;
+    align-self: center;
+
+    padding: 1px;
+    width: 90px;
+    height: 30px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: 0.5s;
+    margin: 8px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+}
+.link-comprar{
+    text-decoration: none;
+    color: #ededed;
+    
+}
+
+.hr-1{
+    width: 300px;
+    border: 1px solid #a8a8a8c7;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    position: relative;
+    left: 50vw;
+    transform: translateX(-50%);
+}
+.hr-2{
+    width: 200px;
+    border: 1px solid #afafafc7;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    position: relative;
+    left: 50vw;
+    transform: translateX(-50%);
+}
+
+.btn-comprar:hover, .btn-sair:hover{
+    background: linear-gradient(160deg,rgb(81, 5, 133), rgba(148, 1, 128, 0.801));
+    box-shadow: 4px 3px 10px rgba(137, 0, 201, 0.623);
+
+    transform: translateY(-2px);
+}
+
+/* Navbar - Henrique */
+
+.navbar-admin{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+    background: rgba(19, 19, 19, 0.736);
+    padding: 18px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 4px 15px rgb(0, 0, 0);
+}
+
+.navbar-admin a{
+    text-decoration: none;
+    color: #fff;
+
+    background: linear-gradient(
+        160deg,
+        rgb(119, 7, 194),
+        rgba(218, 2, 189, 0.8)
+    );
+
+    padding: 12px 22px;
+    border-radius: 12px;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.navbar-admin a:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(173,0,253,.5);
+}
+
+/*Responsivo navbar*/
+
+@media (max-width: 768px){
+
+    .navbar-admin{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .navbar-admin a{
+        text-align: center;
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    /* último botão ocupa a linha inteira */
+    .navbar-admin a:last-child{
+        grid-column: 1 / -1;
+    }
+
+}
+
+/*Tabela*/
+
+
+/* =========================
+   TABELA DE PEDIDOS
+========================= */
+
+.titulo-pedidos{
+    text-align: center;
+    font-size: 2rem;
+    margin: 40px 0 20px;
+    color: #fff;
+}
+
+.tabela-pedidos{
+    width: 95%;
+    max-width: 1200px;
+    margin: 20px auto;
+    border-collapse: collapse;
+
+    background: rgb(32, 32, 32);
+    border: 2px solid #9408d4;
+
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.349);
+}
+
+.tabela-pedidos th{
+    background: linear-gradient(
+        160deg,
+        rgb(119, 7, 194),
+        rgba(218, 2, 189, 0.8)
+    );
+    color: white;
+    padding: 15px;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+.tabela-pedidos td{
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+    color: #f5f5f5;
+}
+
+.tabela-pedidos tr:hover{
+    background: rgba(255,255,255,.05);
+}
+
+.tabela-pedidos tr:last-child td{
+    border-bottom: none;
+}
+
+.btn-ampliar{
+    background: linear-gradient(
+        160deg,
+        rgb(119, 7, 194),
+        rgba(218, 2, 189, 0.8)
+    );
+
+    color: white;
+    border: 2px solid #9408d4;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,.3);
+}
+
+.btn-ampliar:hover{
+    background: linear-gradient(
+        160deg,
+        rgb(81, 5, 133),
+        rgba(148, 1, 128, 0.8)
+    );
+
+    box-shadow: 4px 3px 10px rgba(137, 0, 201, 0.623);
+    transform: translateY(-2px);
+}
+
+.sem-pedidos{
+    text-align: center;
+    font-size: 1.1rem;
+    color: #ccc;
+    margin: 30px 0;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 768px){
+
+    .tabela-pedidos{
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .titulo-pedidos{
+        font-size: 1.6rem;
+    }
+
+    .tabela-pedidos th,
+    .tabela-pedidos td{
+        padding: 10px;
+        font-size: .9rem;
+    }
+}

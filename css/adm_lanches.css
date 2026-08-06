@@ -1,0 +1,369 @@
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 768px){
+
+    header h2{
+        font-size: 24px;
+        text-align: center;
+        margin: 15px 10px;
+    }
+
+    /* Botões superiores */
+    body > button{
+        width: calc(100% - 20px);
+        margin: 5px 10px;
+        height: 50px;
+        display: block;
+    }
+
+    /* Container */
+    .container{
+        width: 95%;
+        margin: 15px auto;
+    }
+
+    /* Cards */
+    .card{
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+
+    .card h3{
+        text-align: center;
+        font-size: 22px;
+    }
+
+    /* Formulário */
+    form{
+        width: 100%;
+    }
+
+    label{
+        display: block;
+        margin-top: 10px;
+    }
+
+    input{
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+
+    .btn-salvar{
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    /* Tabela */
+    table{
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        width: 100%;
+    }
+
+    th,
+    td{
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    /* Botões de ação */
+    .btn-editar,
+    .btn-excluir{
+        display: inline-block;
+        margin: 2px;
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+}
+
+/* Celulares pequenos */
+
+@media (max-width: 480px){
+
+    header h2{
+        font-size: 20px;
+    }
+
+    .card h3{
+        font-size: 18px;
+    }
+
+    th,
+    td{
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    .btn-editar,
+    .btn-excluir{
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin: 3px 0;
+        box-sizing: border-box;
+    }
+}
+
+.table-container{
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Schnayda */
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    min-height:100vh;
+    background:linear-gradient(135deg,#92078b,#5b5fc7,#26ceb7);
+    background-attachment:fixed;
+}
+
+
+
+header{
+    text-align:center;
+    padding:30px 0;
+}
+
+header h2{
+    color:rgb(255, 255, 255);
+    font-size:40px;
+    margin:0;
+    font-family:bodoni;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:0 auto 40px auto;
+}
+
+.card{
+    background:rgba(255,255,255,.95);
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+    margin-bottom:35px;
+}
+
+h3{
+    color:#7c0476;
+    font-size:30px;
+    margin-top:0;
+    margin-bottom:30px;
+    font-family: bodoni;
+}
+
+form{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    align-items:flex-end;
+}
+
+label{
+    display:block;
+    color:#0a0a0a;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+input{
+    width:180px;
+    padding:12px;
+    border:1px solid #7c0476;
+    border-radius:12px;
+    outline:none;
+    font-family: bodoni;
+
+}
+
+input:focus{
+    border-color:#7c0476;
+    box-shadow:0 0 10px rgba(124,4,118,.2);
+}
+
+button{
+    background:#7c0476;
+    color:white;
+    border:none;
+    padding:14px 24px;
+    border-radius:12px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#26ceb7;
+}
+
+.btn-salvar{
+    background:#7c0476;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:20px;
+}
+
+table th{
+    background:#7c0476;
+    color:white;
+    padding:18px;
+}
+
+table td{
+    background:white;
+    padding:18px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+
+table tr:hover td{
+    background:#f7eff7;
+}
+
+.btn-editar{
+   background:#7c0476;
+    color:white;
+    border:none;
+    padding:14px 24px;
+    border-radius:12px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-excluir{
+    background:#7c0476;
+    color:white;
+    border:none;
+    padding:14px 24px;
+    border-radius:12px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-editar:hover{
+    background:#1db7a3;
+}
+
+.btn-excluir:hover{
+    background:#1db7a3;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 768px){
+
+    header h2{
+        font-size: 24px;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    body > button{
+        display: block;
+        width: calc(100% - 20px);
+        margin: 8px 10px;
+    }
+
+    .container{
+        width: 95%;
+    }
+
+    .card{
+        padding: 20px;
+    }
+
+    .card h3{
+        font-size: 22px;
+        text-align: center;
+    }
+
+    /* FORMULÁRIO */
+
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: stretch;
+    }
+
+    input{
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .btn-salvar{
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    /* TABELA */
+
+    table{
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    th,
+    td{
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .btn-editar,
+    .btn-excluir{
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px){
+
+    header h2{
+        font-size: 20px;
+    }
+
+    .card{
+        padding: 15px;
+    }
+
+    .card h3{
+        font-size: 18px;
+    }
+
+    th,
+    td{
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .btn-editar,
+    .btn-excluir{
+        display: block;
+        width: 100%;
+        margin: 4px 0;
+        box-sizing: border-box;
+        text-decoration: none;
+    }
+}
+
+.table-container{
+    width: 100%;
+    overflow-x: auto;
+}

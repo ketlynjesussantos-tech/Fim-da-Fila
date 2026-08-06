@@ -1,0 +1,258 @@
+.body-cadastro {
+    
+    margin: 100px;
+    display: flex;
+    justify-content: flex;
+    align-items: center;
+
+    background: linear-gradient(160deg,rgba(32, 122, 150, 0.884), rgb(90, 1, 192));
+    
+    
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+    
+
+}
+
+
+.container-cadastro {
+
+    /* coloquei esse margin top porque o container tava muito pra baixo - Henrique */
+    margin-top: -50px;
+
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f0f0;
+    min-width: 320px;
+
+
+    min-height: 600px;
+    padding: 30px 20px;
+
+
+
+    transition: 1s;
+    border-radius: 45px;
+    border: 2px solid #9308d4c9;
+    box-shadow: 6px 3px 10px rgba(0, 0, 0, 0.267);
+    background: linear-gradient(160deg, rgb(15, 0, 80), rgb(15, 15, 15));
+
+    position: absolute;
+    top:9vw;
+    left:42vw;
+
+    z-index: 3;
+
+
+}
+
+.h1-sigin {
+
+    font-size: 100px;
+    color: rgba(204, 0, 255, 0.822);
+    
+    font-weight: 1000;
+    font-family: kolker brush, cursive;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    
+
+}
+
+.container-cadastro:hover {
+
+    transform: translateY(-4px);
+    box-shadow: 0px 4px 10px rgba(255, 0, 234, 0.452);
+
+}
+
+.btn-cadastro{
+
+    border-radius: 20px;
+    border: 2px solid ;
+    border-color: #9408d4;
+
+    background: linear-gradient(160deg,rgb(119, 7, 194), rgba(218, 2, 189, 0.801));
+    color: #ededed;
+
+    padding: 1px 32px;
+    font-weight: 500;
+    justify-content: center;
+    align-self: center;
+
+    width: 180px;
+    height: 30px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: 0.5s;
+    margin: 8px;
+    margin-bottom: 10px;
+    margin-top: 40px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+}
+
+.btn-link-home{
+
+    border-radius: 20px;
+    border: 2px solid ;
+    border-color: #9408d4;
+
+    background: linear-gradient(160deg,rgb(119, 7, 194), rgba(218, 2, 189, 0.801));
+    color: #ededed;
+
+    padding: 1px 32px;
+    font-weight: 500;
+    justify-content: center;
+    align-self: center;
+
+    width: 130px;
+    height: 30px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: 0.5s;
+    margin: 8px;
+    margin-bottom: 20px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.btn-link-home:hover, .btn-cadastro:hover {
+
+    transform: translateY(-4px);
+    box-shadow: 1px 3px 10px rgba(175, 2, 255, 0.685);
+
+}
+
+.input-email, .input-senha, .input-usuario, .input-turma, .input-turno, .input-cargo {
+
+    border-radius: 20px;
+    border: 2px solid ;
+    border-color: #9408d4;
+    color: #000000;
+
+    padding: 1px 32px;
+    font-weight: 500;
+    justify-content: center;
+    align-self: center;
+
+    width: 200px;
+    height: 30px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: 0.8s;
+    margin: 8px;
+    
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+}
+
+.input-email:hover, .input-senha:hover, .input-usuario:hover, .input-turma:hover, .input-turno:hover, .input-cargo:hover {
+
+    transform: translateY(-4px);
+    box-shadow: 0px 4px 10px rgba(201, 0, 184, 0.452);
+}
+
+.label,.input-email, .input-senha {
+
+    display: flex;
+    flex-direction:initial;
+    
+
+}
+
+
+.label{
+    color: #ffffff;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+
+}
+.input-email:focus, .input-senha:focus, .input-usuario:focus, .input-turma:focus, .input-turno:focus, .input-cargo:focus{
+
+    background-color: rgb(190, 190, 190);
+
+}
+
+
+
+::placeholder{
+
+    color: rgb(120, 120, 120);
+
+}
+
+/* Responsividade */
+
+@media (max-width: 768px){
+
+    .body-cadastro{
+
+        margin: 0;
+
+        min-height: 100vh;
+
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+
+        padding: 20px;
+    }
+
+    .container-cadastro{
+
+        position: static;
+
+        width: 100%;
+        max-width: 420px;
+
+        min-width: auto;
+
+        height: auto;
+
+        padding: 25px 20px;
+
+        left: auto;
+        top: auto;
+
+        margin: 20px 0;
+    }
+
+    .h1-sigin{
+
+        font-size: 70px;
+
+        margin-bottom: 15px;
+    }
+
+    .input-email,
+    .input-senha,
+    .input-usuario{
+
+        width: 100%;
+
+        max-width: 280px;
+    }
+
+    .btn-cadastro,
+    .btn-link-home{
+
+        max-width: 250px;
+
+        height: 40px;
+    }
+
+    .label{
+
+        font-size: 14px;
+    }
+}
